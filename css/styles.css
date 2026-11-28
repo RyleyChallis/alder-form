@@ -223,12 +223,14 @@ label {
     .container {
         width: 100%;
         max-width: 95%;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0 auto 0 0;
     }
 
     .section-header {
-        max-width: 70%;
+
+        p {
+            max-width: clamp(32ch, 80vw, 72ch);
+        }
     }
 
     .row-container {
