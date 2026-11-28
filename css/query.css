@@ -30,7 +30,7 @@
             & .left-side, & .right-side {
                 & .form-group {
                     input, select, textarea {
-                        width: 90%;
+                        width: 100%;
                     }
                 }
             }
