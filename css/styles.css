@@ -307,7 +307,9 @@ label {
     padding-bottom: 75px;
 
     .section-header {
-        max-width: 80%;
+        p {
+            max-width: clamp(32ch, 80vw, 72ch);
+        }
     }
     .container {
         padding-right: 0;
