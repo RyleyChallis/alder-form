@@ -42,6 +42,15 @@
 }
 
 @media (max-width: 768px) {
+    .container {
+        padding-left: 1.5rem;
+    }
+    p.desktop-only {
+        display: none;
+    }
+    p.mobile-only {
+        display: block !important;
+    }
     nav {
         justify-content: flex-start;
         padding: 1.5rem;
@@ -59,14 +68,15 @@
             display: block !important;
         }
     }
-    .container {
-        padding-left: 1.5rem;
-    }
-    p.desktop-only {
-        display: none;
-    }
-    p.mobile-only {
-        display: block !important;
+    footer {
+        .row-container {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .footer-bottom {
+            flex-direction: column;
+            align-items: flex-start;
+        }
     }
 }
 
